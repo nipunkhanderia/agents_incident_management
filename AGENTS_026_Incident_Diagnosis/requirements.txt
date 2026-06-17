@@ -1,0 +1,11 @@
+langchain==0.3.25
+langchain-ollama==0.3.3
+langchain-groq==0.3.2
+langchain-community==0.3.24
+groq==0.25.0
+chromadb==1.0.10
+streamlit==1.45.1
+sentence-transformers==4.1.0
+pydantic==2.11.3
+deepeval==2.4.3
+plotly==6.1.2
